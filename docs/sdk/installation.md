@@ -1,7 +1,7 @@
 # Installation
 
 ```bash
-npm install sandworm
+npm install @sandworm-ai/sdk
 ```
 
 The SDK requires Node.js 18+.

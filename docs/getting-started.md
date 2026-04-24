@@ -3,7 +3,7 @@
 ## 1. Install the SDK
 
 ```bash
-npm install sandworm
+npm install @sandworm-ai/sdk
 ```
 
 ## 2. Create a project
@@ -13,7 +13,7 @@ Go to [sandworm.lilicorp.dev](https://sandworm.lilicorp.dev), create an organiza
 ## 3. Initialize the client
 
 ```ts
-import { Sandworm } from 'sandworm';
+import { Sandworm } from '@sandworm-ai/sdk';
 
 const sw = new Sandworm({
   apiKey: 'sw_live_...',

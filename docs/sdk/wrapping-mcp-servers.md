@@ -4,7 +4,7 @@ Use `wrapMcpServer()` to automatically trace all tools registered on an MCP serv
 
 ```ts
 import { McpServer } from '@modelcontextprotocol/sdk/server/mcp.js';
-import { Sandworm } from 'sandworm';
+import { Sandworm } from '@sandworm-ai/sdk';
 
 const sw = new Sandworm({
   apiKey: 'sw_live_...',

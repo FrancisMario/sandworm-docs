@@ -1,7 +1,7 @@
 # Configuration
 
 ```ts
-import { Sandworm } from 'sandworm';
+import { Sandworm } from '@sandworm-ai/sdk';
 
 const sw = new Sandworm({
   apiKey: 'sw_live_...',          // Required
